@@ -11,6 +11,7 @@ ENTRY = "Our lead designer locked himself in the mocap studio for 214 days metho
 
 
 def main():
+    assert "\n" not in ENTRY and len(ENTRY) <= 200
     print(ENTRY)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
